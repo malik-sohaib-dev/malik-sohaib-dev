@@ -4,7 +4,7 @@
 
 **I architect multi-cloud platforms, real-time systems, and RAG / AI products end-to-end.**
 
-[Portfolio](https://malik-sohaib.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/malik-sohaib) · [GitHub](https://github.com/malik-sohaib-dev)
+[Portfolio](https://maliksohaib.com/) · [LinkedIn](https://www.linkedin.com/in/malik-sohaib) · [GitHub](https://github.com/malik-sohaib-dev)
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2600&pause=900&color=A3A3FF&center=true&vCenter=true&width=640&lines=Full+stack+%E2%86%92+cloud+%E2%86%92+production+AI;React+%C2%B7+TypeScript+%C2%B7+Node+%C2%B7+Elixir%2FPhoenix;RAG+%C2%B7+embeddings+%C2%B7+vector+search;Ship+things+that+stay+up" alt="Typing intro" />
 
@@ -17,7 +17,7 @@
 - **Platforms**: Multi-cloud (AWS · GCP), containers, CI/CD, services that scale.
 - **Real-time**: WebSockets, live pipelines, systems that feel instant.
 - **AI in production**: RAG, embeddings, LLM APIs, guarded + observable deployments.
-- **Craft** :This [portfolio](https://malik-sohaib.vercel.app/) is built with **React**, **TypeScript**, **Vite**, **Tailwind**, **Three.js**, **Mermaid**, and a lot of motion polish.
+- **Craft** :This [portfolio](https://maliksohaib.com/) is built with **React**, **TypeScript**, **Vite**, **Tailwind**, **Three.js**, **Mermaid**, and a lot of motion polish.
 
 ### Stack snapshot
 
